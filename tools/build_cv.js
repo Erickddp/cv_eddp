@@ -34,7 +34,7 @@ const T = {
                 role: 'AI Engineer y fundador', org: 'EDDP Servicios', where: 'Remoto', date: 'Sep 2025 – Actualidad',
                 b: [
                     'Diseño y desarrollo de Timbra, plataforma de facturación CFDI 4.0 sin renta mensual (factura.erickddp.com).',
-                    'Inteligencia MX: consola fiscal pública con 27 leyes con fuente oficial, 137 cifras de ley y 129 reglas de cálculo.',
+                    'Inteligencia MX: consola fiscal pública con 89 leyes con fuente oficial, 179 cifras de ley y 152 reglas de cálculo.',
                     'Automatizaciones con n8n, Python y LLMs para clientes: clasificación de gastos, reportes y asistentes.',
                     'Sitios web y tiendas en línea para negocios, más contabilidad y orientación fiscal a PyMEs.'
                 ]
@@ -103,7 +103,7 @@ const T = {
                 role: 'AI Engineer & Founder', org: 'EDDP Servicios', where: 'Remote', date: 'Sep 2025 – Present',
                 b: [
                     'Designed and built Timbra, a CFDI 4.0 e-invoicing platform with no monthly fee (factura.erickddp.com).',
-                    'Inteligencia MX: public tax console with 27 laws linked to official sources, 137 statutory figures and 129 calculation rules.',
+                    'Inteligencia MX: public tax console with 89 laws linked to official sources, 179 statutory figures and 152 calculation rules.',
                     'Automations with n8n, Python and LLMs for clients: expense classification, reporting and assistants.',
                     'Websites and online stores for businesses, plus accounting and tax guidance for SMBs.'
                 ]
